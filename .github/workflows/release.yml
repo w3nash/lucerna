@@ -104,7 +104,7 @@ jobs:
           echo "id=$id" >> "$GITHUB_OUTPUT"
       # tauri-apps/tauri-action action-v1.0.0. Builds the installers, signs the
       # updater bundles, and uploads both plus latest.json to the release.
-      - uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f
+      - uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
